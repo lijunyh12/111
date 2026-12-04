@@ -1,0 +1,1111 @@
+{
+  "sites": [
+    {
+      "key": "py_37dianyingwang",
+      "name": "37电影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]37电影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_55dianyingwang",
+      "name": "55电影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]55电影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_66dapianwang",
+      "name": "66大片网",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]66大片网.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_555dianshiju",
+      "name": "555电视剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]555电视剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_808dianying",
+      "name": "808电影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]808电影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_1234dianshiju",
+      "name": "1234电视剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]1234电视剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_6080xinshijue",
+      "name": "6080新视觉",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]6080新视觉.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_6080dianying",
+      "name": "6080电影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]6080电影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_bilibili",
+      "name": "哔哩哔哩",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]bilibili.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_cnflix",
+      "name": "CNFLIX",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]CNFLIX.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_laobingyingyuan",
+      "name": "老兵影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]老兵影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_fofo",
+      "name": "FoFo影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]FoFo影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_libvio",
+      "name": "LIBVIO",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]LIBVIO.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_pomo",
+      "name": "pomo",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]pomo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_vidhub",
+      "name": "vidhub",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]vidhub.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_vsyingyuan",
+      "name": "VS影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]VS影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_zipodianshiju",
+      "name": "ZIPO电视剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]ZIPO电视剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_aiguadianshiju",
+      "name": "爱瓜电视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]爱瓜电视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_aikanjiqi",
+      "name": "爱看机器",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]爱看机器.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_aiqiyi",
+      "name": "爱奇艺",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]爱奇艺.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_baduyingyuan",
+      "name": "八度影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]八度影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_bajieyingyuan",
+      "name": "八戒影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]八戒影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_bajiaojuchang",
+      "name": "芭蕉剧场",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]芭蕉剧场.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_baiyangyingyuan",
+      "name": "白洋影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]白洋影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_baihuayingyuan",
+      "name": "百花影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]百花影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_caijiyi",
+      "name": "采集聚合",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]采集聚合.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_caomeiyingyuan",
+      "name": "草莓影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]草莓影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_chabeihu",
+      "name": "茶杯狐",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]茶杯狐.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_changzhangyingyuan",
+      "name": "厂长影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]厂长影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_changzhangziyuan",
+      "name": "厂长资源",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]厂长资源.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_chujianyingyuan",
+      "name": "初见影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]初见影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_dabaiyingyuan",
+      "name": "大白鲨影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]大白鲨影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_damayingyuan",
+      "name": "大马猴影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]大马猴影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_daxiangjuchang",
+      "name": "大象剧场",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]大象剧场.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_dairuanyingyuan",
+      "name": "袋鼠影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]袋鼠影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_diduan",
+      "name": "低端影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]低端影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_diduan2",
+      "name": "嘀嗒影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]嘀嗒影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_dijiujuchang",
+      "name": "第九剧场",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]第九剧场.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_diqizu",
+      "name": "第七剧组",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]第七剧组.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_dianyingtiantang",
+      "name": "电影天堂",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]电影天堂.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_dianyingyunji",
+      "name": "电影云集",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]电影云集.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_dieka",
+      "name": "碟卡影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]碟卡影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_douyin",
+      "name": "抖音",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]抖音.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_doujiang",
+      "name": "豆瓣",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]豆瓣.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_dujiangdiku",
+      "name": "独播独库",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]独播独库.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_duoduoyingyuan",
+      "name": "多多影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]多多影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_duopayingyuan",
+      "name": "多帕影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]多帕影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_fanzhuo",
+      "name": "饭桌影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]饭桌影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_fantuan",
+      "name": "饭团影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]饭团影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_feikuaitv",
+      "name": "飞快TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]飞快TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_feiniuyingyuan",
+      "name": "飞牛影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]飞牛影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_feifanziyuan",
+      "name": "非凡资源",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]非凡资源.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_fengye",
+      "name": "枫叶",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]枫叶.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_fengye4k",
+      "name": "枫叶4K",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]枫叶4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_fengyeyingshi",
+      "name": "枫叶影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]枫叶影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_gaoqingjiduan",
+      "name": "高清极速",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]高清极速.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_gongqingchun",
+      "name": "共青春",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]共青春.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_guzhi",
+      "name": "谷子",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]谷子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_guazidiantai",
+      "name": "瓜子电台",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]瓜子电台.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_guaziapp",
+      "name": "瓜子APP",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]瓜子APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_guanfengyingshi",
+      "name": "观风影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]观风影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_guojibashi",
+      "name": "国际巴士",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]国际巴士.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_hanxiaopu",
+      "name": "韩小普",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]韩小普.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_huashutv",
+      "name": "华数TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]华数TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_huajinapp",
+      "name": "华金APP",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]华金APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_juhezhu",
+      "name": "聚合柱",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]聚合柱.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_juyingyuan",
+      "name": "剧影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]剧影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_juluntv",
+      "name": "剧论TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]剧论TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_jueshiyingshi",
+      "name": "爵士影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]爵士影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_kaixindianshi",
+      "name": "开心电视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]开心电视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_kanjuai",
+      "name": "看剧AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]看剧AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_kandiantv",
+      "name": "看点TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]看点TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_kanjuai19",
+      "name": "看剧AI19",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]看剧AI19.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_kangju",
+      "name": "康剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]康剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_kangju2",
+      "name": "康剧2",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]康剧2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_mangguotv",
+      "name": "芒果TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]芒果TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_meijutiantang",
+      "name": "美剧天堂",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]美剧天堂.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_mimiyuan",
+      "name": "蜜蜜源",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]蜜蜜源.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_miaosha",
+      "name": "秒杀",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]秒杀.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_mofayingshi",
+      "name": "魔法影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]魔法影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_moxiaoying",
+      "name": "莫小影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]莫小影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_niyaoshipin",
+      "name": "泥要视频",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]泥要视频.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_nunu",
+      "name": "努努影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]努努影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_paopaoyingyuan",
+      "name": "泡泡影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]泡泡影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_pingguo",
+      "name": "苹果视频",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]苹果视频.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_qidian",
+      "name": "奇点影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]奇点影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_qiyouyingyuan",
+      "name": "奇优影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]奇优影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_qingniuyingyuan",
+      "name": "青牛影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]青牛影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_qingwayingshi",
+      "name": "青蛙影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]青蛙影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_qingshan",
+      "name": "青山影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]青山影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_qingshiyingshi",
+      "name": "青狮影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]青狮影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_shoujiyingyuan",
+      "name": "手机影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]手机影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_soujuai",
+      "name": "搜剧AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]搜剧AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_sulian",
+      "name": "速连",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]速连.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_tegou",
+      "name": "特狗",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]特狗.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_tumiandianshi",
+      "name": "兔免电视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]兔免电视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_wangbi",
+      "name": "网比",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]网比.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_wangfei",
+      "name": "网飞TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]网飞TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_wangfeimao",
+      "name": "网飞猫",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]网飞猫.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_weishi",
+      "name": "威视TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]威视TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_wujidianying",
+      "name": "无极电影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]无极电影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_xiguashipin",
+      "name": "西瓜视频",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]西瓜视频.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_xiariyingyuan",
+      "name": "夏日影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]夏日影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_xianzongyingyuan",
+      "name": "仙踪影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]仙踪影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_xianyu",
+      "name": "咸鱼影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]咸鱼影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_xiaopiyingshi",
+      "name": "小皮影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]小皮影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_xiaopingguo",
+      "name": "小苹果",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]小苹果.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_xingchen",
+      "name": "星辰",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]星辰.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_xingchenyingyuan",
+      "name": "星辰影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]星辰影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_xiongdi",
+      "name": "兄弟影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]兄弟影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_yiqiju",
+      "name": "一起剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]一起剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_yiqiyingshi",
+      "name": "一起影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]一起影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_yixi",
+      "name": "一席",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]一席.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_yingji",
+      "name": "影集",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]影集.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_yingshimiaosha",
+      "name": "影视秒杀",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]影视秒杀.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_youku",
+      "name": "优酷",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]优酷.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_yutangshe",
+      "name": "鱼塘社",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]鱼塘社.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_yunduoyingshi",
+      "name": "云朵影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]云朵影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_zhizhiyingyuan",
+      "name": "枝枝影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]枝枝影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_zhouluiyingku",
+      "name": "周六影库",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]周六影库.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_zhuiguang",
+      "name": "追光影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]追光影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_zhuidaren",
+      "name": "追剧达人",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]追剧达人.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_zhuiju",
+      "name": "追剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]追剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ]
+}
