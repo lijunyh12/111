@@ -955,10 +955,10 @@
       "filterable": 1
     },
     {
-      "key": "py_xiaopingguo",
-      "name": "小苹果",
+      "key": "py_huanguo",
+      "name": "黄果",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]小苹果.py",
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/黄果.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
