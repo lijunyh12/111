@@ -262,10 +262,10 @@
       "filterable": 1
     },
     {
-      "key": "py_changzhangziyuan",
-      "name": "厂长资源",
+      "key": "py_haochangzhang",
+      "name": "好厂长",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/[影]厂长资源.py",
+      "api": "https://raw.githubusercontent.com/lijunyh12/111/main/py/好厂长.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
